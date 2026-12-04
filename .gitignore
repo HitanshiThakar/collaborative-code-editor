@@ -1,0 +1,10 @@
+# Personal notes
+notes.txt
+**/notes.txt
+
+# Dependencies & secrets
+node_modules/
+**/node_modules/
+.env
+.env.*
+

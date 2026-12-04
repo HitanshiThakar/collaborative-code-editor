@@ -1,0 +1,9 @@
+Backend/node_modules
+Backend/.env
+.git
+node_modules
+.env
+**/node_modules
+**/.git
+notes.txt
+**/notes.txt
